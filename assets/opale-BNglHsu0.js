@@ -1,0 +1,1 @@
+import{u as o,c as e}from"./auth-BvY5DpY1.js";import{b as t}from"./identite-l43Ew0-x.js";import{cj as s,ck as m}from"./trone-Cg-y2AC0.js";const a=e("mnd_opale",s),n=()=>o(a);t(a,m);const p=e("mnd_opale_compte",{}),l=()=>o(p);t(p,"mnd_opale_compte");export{n as a,a as o,l as u};
