@@ -1,1 +1,0 @@
-import{u as i,c}from"./auth-voQfoIQV.js";import{b as u}from"./identite-BjOhfJAp.js";const s=c("mnd_objectifs_du_mois",{}),n=()=>i(s);u(s,"mnd_objectifs_du_mois");function f(t,o){s.set(e=>({...e??{},[t]:o&&o>0?Math.round(o):0}))}export{f,n as u};
