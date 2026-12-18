@@ -1,1 +1,0 @@
-import{z as c}from"./paliers-D1AUcGDO.js";import{bJ as u}from"./trone-CkguqbDf.js";function L(t,i){f([t],i)}function f(t,i){const r=new Set(t);r.size&&c.set(n=>{let s=!1;const o=n.map(e=>{if(!r.has(e.id))return e;const a=u(e,i);return a!==e&&(s=!0),a});return s?o:n})}export{L as a,f as n};
