@@ -1,1 +1,0 @@
-import{u as r,c as o}from"./auth-DKPIL4A_.js";import{b as i}from"./identite-NXAmKQjv.js";import{G as t,H as s}from"./paliers-DWNxK-Ef.js";const e=o("mnd_equilibre_du_dirigeant",t);i(e,s);const E=()=>r(e);export{E as u};
